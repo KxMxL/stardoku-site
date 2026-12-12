@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.kryptonplay",
+      "sha256_cert_fingerprints": [
+        "EF:CE:D0:B9:0B:74:BA:34:12:94:A0:C2:3D:92:28:58:1B:F5:F8:5F:E4:12:92:1B:96:B6:DB:4E:7B:7A:A8:64",
+        "72:9A:51:7D:F0:11:B3:6A:9A:05:A8:0C:89:07:CE:16:50:3F:D1:20:70:A4:68:93:BE:BB:23:8F:A5:E2:BF:F0"
+      ]
+    }
+  }
+]
